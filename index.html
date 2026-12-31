@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atty Duron | Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Portfolio of Atty Duron, mechanical engineering technologist: 3D CAD models, mechanism design, and engineering projects.">
+
+  <!-- Sets light or dark before the page draws, so it never flashes -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+      document.documentElement.setAttribute("data-theme", saved || (prefersLight ? "light" : "dark"));
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header (same on every page; only aria-current changes) ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="index.html" aria-label="Home">AD</a>
+
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>Home</a></li>
+          <li><a href="about.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>About</a></li>
+          <li><a href="projects.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></svg>Projects</a></li>
+          <li><a href="resume.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>Resume</a></li>
+        </ul>
+
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero container">
+      <div>
+        <p class="terminal-tag">&gt; G28 ; homing<span class="cursor">_</span></p>
+        <p class="hero-hello">Hello, I'm Atty.</p>
+        <h1>I design and build <span class="accent">mechanical systems</span> that work.</h1>
+        <p class="hero-lead">
+          Mechanical Engineering Technology graduate from ECPI University. I turn ideas into
+          3D models, full assemblies, and working mechanisms, from engines to robotic arms.
+        </p>
+
+        <!-- Edit the rotating phrases here, separated by | -->
+        <p class="typed-line" data-words="3D CAD Modeling | Mechanism Design | GD&amp;T and DFM | Finite Element Analysis | 3D Printing &amp; Prototyping">
+          <span class="typed-text"></span><span class="caret" aria-hidden="true"></span>
+        </p>
+
+        <div class="btn-row">
+          <a class="btn btn-primary" href="projects.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></svg>
+            View Projects
+          </a>
+          <a class="btn btn-outline" href="resume.html">View Resume</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <span class="dimension d1">ATTY_DURON.SLDPRT</span>
+        <div class="hero-photo">
+          <img src="assets/images/profile.jpg" alt="Atty Duron" width="898" height="871">
+        </div>
+        <span class="dimension d2">METAIRIE, LA</span>
+      </div>
+    </section>
+
+    <!-- ===== Quick facts ===== -->
+    <section class="container reveal">
+      <div class="stats">
+        <div class="card stat"><strong>B.S. MET</strong><span>ECPI University, Dec 2026</span></div>
+        <div class="card stat"><strong>Inventor</strong><span>Autodesk Certified</span></div>
+        <div class="card stat"><strong>Bilingual</strong><span>English &amp; Spanish</span></div>
+      </div>
+    </section>
+
+    <!-- ===== What I do ===== -->
+    <section class="section container">
+      <div class="section-title reveal">
+        <span class="eyebrow">What I do</span>
+        <h2>From sketch to <span class="accent">working mechanism.</span></h2>
+        <p>Every project starts as an idea and ends as a model that moves, fits, and holds up.</p>
+      </div>
+
+      <div class="focus-grid">
+        <article class="card focus-card reveal">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></svg></div>
+          <h3>3D CAD Modeling</h3>
+          <p>Parts and full assemblies in SOLIDWORKS, Autodesk Inventor, Fusion 360, and AutoCAD, with joint constraints that prove the motion works.</p>
+        </article>
+
+        <article class="card focus-card reveal">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+          <h3>Mechanism Design</h3>
+          <p>Linkages, grippers, and clamps tuned for kinematics, lever ratios, and mechanical advantage, checked with FEA in ANSYS.</p>
+        </article>
+
+        <article class="card focus-card reveal">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></svg></div>
+          <h3>Design for Manufacturing</h3>
+          <p>GD&amp;T, DFM, and BOMs backed by hands-on machine tools, CNC, and 3D printing experience.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container reveal">
+      <div class="card connect">
+        <div>
+          <span class="eyebrow">Let's connect</span>
+          <h2>Let's build something.</h2>
+          <p>Open to mechanical design, manufacturing, and engineering technologist roles.</p>
+        </div>
+        <div class="socials">
+          <a class="icon-btn" href="https://www.linkedin.com/in/attyduron" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a class="icon-btn" href="mailto:attyduron64@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </a>
+          <!-- When the YouTube channel is live, add this button (put the channel link in href):
+          <a class="icon-btn" href="https://www.youtube.com/@CHANNEL" aria-label="YouTube" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a> -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span data-year>2026</span> Atty Duron</span>
+      <span>Created by <a href="https://8bit-barahona.vercel.app" target="_blank" rel="noopener">Hector Barahona</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

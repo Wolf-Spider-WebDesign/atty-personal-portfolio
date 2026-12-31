@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Atty Duron</title>
+  <meta name="description" content="Resume of Atty Duron: B.S. Mechanical Engineering Technology, CAD and simulation skills, projects, and experience.">
+
+  <!-- Sets light or dark before the page draws, so it never flashes -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+      document.documentElement.setAttribute("data-theme", saved || (prefersLight ? "light" : "dark"));
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header (same on every page; only aria-current changes) ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="index.html" aria-label="Home">AD</a>
+
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>Home</a></li>
+          <li><a href="about.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>About</a></li>
+          <li><a href="projects.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></svg>Projects</a></li>
+          <li><a href="resume.html" aria-current="page">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>Resume</a></li>
+        </ul>
+
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-header container">
+      <span class="eyebrow">Experience &amp; education</span>
+      <h1>My <span class="accent">Resume</span></h1>
+      <p>Education, technical skills, projects, and experience.</p>
+      <!-- The PDF lives at assets/resume.pdf. Replace that file to update the download. -->
+      <div class="btn-row no-print">
+        <a class="btn btn-primary" href="assets/resume.pdf" download="Atty-Duron-Resume.pdf">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          Download Resume
+        </a>
+        <button class="btn btn-outline" type="button" onclick="window.print()">Print</button>
+      </div>
+    </section>
+
+    <section class="container reveal">
+      <div class="card resume-frame">
+        <article class="resume-sheet">
+          <header class="resume-head">
+            <h2>Atty Duron</h2>
+            <p class="role">Mechanical Engineering Technologist</p>
+            <div class="resume-contact">
+              <span>Metairie, LA 70003</span>
+              <a href="mailto:attyduron64@gmail.com">attyduron64@gmail.com</a>
+              <a href="tel:+15043209577">(504) 320-9577</a>
+              <a href="https://www.linkedin.com/in/attyduron" target="_blank" rel="noopener">linkedin.com/in/attyduron</a>
+            </div>
+          </header>
+
+          <section class="resume-section">
+            <h3>Education</h3>
+            <div class="resume-item">
+              <div class="resume-item-head">
+                <h4>ECPI University, Virginia Beach, VA</h4>
+                <span class="when">Graduated December 2026</span>
+              </div>
+              <p class="sub">Bachelor of Science in Mechanical Engineering Technology · GPA 3.06</p>
+              <ul>
+                <li>Relevant coursework: Applied Calculus I &amp; II, Physics, DC and AC Circuits, Applied Engineering Programming,
+                  Statics, Dynamics, 3-D Modeling I, II &amp; Lab, Manufacturing Processes, Machine Tools I &amp; Lab, Machine Design,
+                  Applied Strength of Materials, Applied Thermodynamics, Applied Fluid Mechanics, Applied Heat Transfer,
+                  Applied Finite Element Analysis</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="resume-section">
+            <h3>Skills</h3>
+            <dl class="resume-skills">
+              <dt>Certifications</dt><dd>Autodesk Inventor Certified, CompTIA A+ Certified</dd>
+              <dt>Languages</dt><dd>Bilingual: English &amp; Spanish</dd>
+              <dt>CAD &amp; Design</dt><dd>SOLIDWORKS, Autodesk Inventor, Fusion 360, AutoCAD</dd>
+              <dt>Engineering &amp; Simulation</dt><dd>NI Multisim, LabVIEW, PIPE-FLO, Automation Studio, MathCAD, Flash Studio, Flash Cut CNC 4, AxSTREAM, ANSYS</dd>
+              <dt>Technical</dt><dd>Mechanical Diagnostics, Circuit Analysis, CAD Model Verification, Equipment Calibration &amp; Adjustment, Finite Element Analysis Basics, GD&amp;T, DFM, 3D Printing/Prototyping, Python-Based Data Analysis, Operations Analysis, BOM</dd>
+              <dt>Professional</dt><dd>Technical Documentation, Team Training &amp; Leadership, Project Management, 5S / Lean Principles</dd>
+              <dt>Office</dt><dd>Microsoft Office Suite (Word, PowerPoint, Excel, Outlook)</dd>
+            </dl>
+          </section>
+
+          <section class="resume-section">
+            <h3>Experience</h3>
+            <div class="resume-item">
+              <div class="resume-item-head">
+                <h4>Grocery Team Trainer / Grocery Auditor</h4>
+                <span class="when">Oct 2024 – Present</span>
+              </div>
+              <p class="sub">Whole Foods Market · New Orleans, LA</p>
+              <ul>
+                <li>Lead onboarding and hands-on training for new team members to ensure adherence to store standards, policies, and customer service expectations.</li>
+                <li>Collaborate with upper management to reinforce an effective and productive work environment.</li>
+                <li>Manage floor inventory flow and stock organization, applying lean organization principles to optimize restocking efficiency and maintain audit readiness.</li>
+              </ul>
+            </div>
+            <div class="resume-item">
+              <div class="resume-item-head">
+                <h4>Delivery Driver / Driver Trainer</h4>
+                <span class="when">May 2022 – Oct 2024</span>
+              </div>
+              <p class="sub">Nola Logistics / Amazon DSP · Elmwood, LA</p>
+              <ul>
+                <li>Completed 140–180 time-sensitive deliveries per shift throughout the Northshore region of Louisiana while meeting Amazon regulations and delivery standards.</li>
+                <li>Maintained a 100% safety compliance record by performing thorough pre- and post-trip inspections and adhering to all DOT and DSP safety protocols.</li>
+                <li>Independently resolved route delays, address issues, and packaging discrepancies to prevent delivery failures and support strong customer satisfaction scores.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="resume-section">
+            <h3>Projects</h3>
+            <div class="resume-item">
+              <div class="resume-item-head"><h4>4-Cylinder Engine Model</h4></div>
+              <ul><li>Designed and modeled a complete 4-cylinder engine assembly in CAD, applying precise GD&amp;T tolerances and mechanical joint constraints to validate kinematic motion and component fit across the crankshaft, pistons, and valvetrain.</li></ul>
+            </div>
+            <div class="resume-item">
+              <div class="resume-item-head"><h4>Articulated Robotic Arm</h4></div>
+              <ul><li>Designed and modeled a multi-axis articulating robotic arm in CAD featuring a rotating base, integrated servo-actuated joints, and a parallel-linkage gripper mechanism with structural weight-reduction cutouts to optimize range of motion, motor torque, and gripping stability.</li></ul>
+            </div>
+            <div class="resume-item">
+              <div class="resume-item-head"><h4>Mechanical Claw</h4></div>
+              <ul><li>Designed, modeled, and assembled an articulating mechanical claw mechanism in CAD, evaluating multi-bar linkage kinematics, joint friction, and lever ratios to maximize gripping force, maintain precise jaw synchronization, and ensure fatigue resistance under repeated cyclic loading.</li></ul>
+            </div>
+            <div class="resume-item">
+              <div class="resume-item-head"><h4>Toggle Clamp Latch</h4></div>
+              <ul><li>Engineered a heavy-duty toggle clamp latch assembly utilizing an over-center four-bar linkage mechanism, optimizing pivot-joint placement and toggle angle to deliver high mechanical advantage, rigid component retention, and fail-safe positive locking under vibration and dynamic loads.</li></ul>
+            </div>
+          </section>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span data-year>2026</span> Atty Duron</span>
+      <span>Created by <a href="https://8bit-barahona.vercel.app" target="_blank" rel="noopener">Hector Barahona</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

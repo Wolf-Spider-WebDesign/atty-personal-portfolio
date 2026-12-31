@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Atty Duron</title>
+  <meta name="description" content="About Atty Duron, a mechanical engineering technology graduate from ECPI University based in Metairie, Louisiana.">
+
+  <!-- Sets light or dark before the page draws, so it never flashes -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+      document.documentElement.setAttribute("data-theme", saved || (prefersLight ? "light" : "dark"));
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header (same on every page; only aria-current changes) ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="index.html" aria-label="Home">AD</a>
+
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>Home</a></li>
+          <li><a href="about.html" aria-current="page">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>About</a></li>
+          <li><a href="projects.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></svg>Projects</a></li>
+          <li><a href="resume.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>Resume</a></li>
+        </ul>
+
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-header container">
+      <span class="eyebrow">About me</span>
+      <h1>Curious about <span class="accent">how things work.</span></h1>
+      <p>Mechanical engineering technologist based in Metairie, Louisiana.</p>
+    </section>
+
+    <section class="container">
+      <div class="about-grid">
+        <div class="hero-visual reveal">
+          <span class="dimension d1">PROFILE.SLDPRT</span>
+          <div class="hero-photo">
+            <img src="assets/images/profile.jpg" alt="Atty Duron" width="898" height="871">
+          </div>
+          <span class="dimension d2">METAIRIE, LA</span>
+        </div>
+
+        <div class="about-text reveal">
+          <h2>Hi, I'm <span class="accent">Atty Duron.</span></h2>
+          <p>
+            I earned my <strong>Bachelor of Science in Mechanical Engineering Technology</strong>
+            from ECPI University in December 2026. My coursework covered statics, dynamics,
+            machine design, strength of materials, thermodynamics, fluid mechanics, heat transfer,
+            and finite element analysis, plus three levels of 3-D modeling and a machine tools lab.
+          </p>
+          <p>
+            In CAD, I've designed complete assemblies, from a <strong>4-cylinder engine</strong>
+            to an <strong>articulated robotic arm</strong>, with a focus on how parts move,
+            fit, and hold up under load. I share my models on YouTube so others can follow the
+            design process.
+          </p>
+
+          <h2>How I work</h2>
+          <p>
+            Before engineering, I spent years in roles that taught me to stay organized and lead.
+            I train new team members at Whole Foods Market and was a driver trainer for an Amazon
+            delivery partner, keeping a <strong>100% safety compliance record</strong>. I bring that
+            same attention to detail, lean thinking, and clear documentation to every design.
+          </p>
+
+          <h2>What I'm looking for</h2>
+          <p>
+            I'm looking for opportunities in <strong>mechanical design, manufacturing, and
+            engineering technology</strong> where I can keep building real products. I'm
+            Autodesk Inventor and CompTIA A+ certified, and bilingual in English and Spanish.
+          </p>
+
+          <div class="btn-row" style="margin-top:1.5rem">
+            <a class="btn btn-primary" href="projects.html">See my projects</a>
+            <a class="btn btn-outline" href="resume.html">View resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section container">
+      <div class="section-title reveal">
+        <span class="eyebrow">Toolbox</span>
+        <h2>Skills &amp; <span class="accent">software.</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="card skill-card reveal">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></svg>CAD &amp; Design</h3>
+          <ul class="chips"><li>SOLIDWORKS</li><li>Autodesk Inventor</li><li>Fusion 360</li><li>AutoCAD</li></ul>
+        </div>
+        <div class="card skill-card reveal">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>Simulation</h3>
+          <ul class="chips"><li>ANSYS</li><li>LabVIEW</li><li>NI Multisim</li><li>MathCAD</li><li>PIPE-FLO</li><li>Automation Studio</li><li>AxSTREAM</li><li>Flash Cut CNC 4</li></ul>
+        </div>
+        <div class="card skill-card reveal">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></svg>Technical</h3>
+          <ul class="chips"><li>GD&amp;T</li><li>DFM</li><li>FEA Basics</li><li>CAD Model Verification</li><li>3D Printing</li><li>Circuit Analysis</li><li>Calibration</li><li>Python Data Analysis</li><li>BOM</li></ul>
+        </div>
+        <div class="card skill-card reveal">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Professional</h3>
+          <ul class="chips"><li>Technical Documentation</li><li>Team Training</li><li>Project Management</li><li>5S / Lean</li><li>Microsoft Office</li><li>English &amp; Spanish</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Journey ===== -->
+    <section class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">My journey</span>
+        <h2>Where I've <span class="accent">been.</span></h2>
+      </div>
+      <div class="card reveal" style="padding:2.2rem; max-width:760px; margin-inline:auto">
+        <ol class="timeline">
+          <li>
+            <span class="when">December 2026</span>
+            <h3>B.S. Mechanical Engineering Technology</h3>
+            <p>ECPI University. Graduated with a focus on 3-D modeling, machine design, and FEA.</p>
+          </li>
+          <li>
+            <span class="when">Oct 2024 – Present</span>
+            <h3>Grocery Team Trainer &amp; Auditor, Whole Foods Market</h3>
+            <p>Training new team members and applying lean principles to inventory flow and audit readiness.</p>
+          </li>
+          <li>
+            <span class="when">May 2022 – Oct 2024</span>
+            <h3>Delivery Driver &amp; Driver Trainer, Nola Logistics / Amazon DSP</h3>
+            <p>140–180 deliveries per shift with a 100% safety compliance record.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span data-year>2026</span> Atty Duron</span>
+      <span>Created by <a href="https://8bit-barahona.vercel.app" target="_blank" rel="noopener">Hector Barahona</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

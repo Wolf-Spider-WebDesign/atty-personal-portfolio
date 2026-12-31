@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Atty Duron</title>
+  <meta name="description" content="3D CAD projects by Atty Duron with video walkthroughs: engine, robotic arm, mechanical claw, and toggle clamp.">
+
+  <!-- Sets light or dark before the page draws, so it never flashes -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+      document.documentElement.setAttribute("data-theme", saved || (prefersLight ? "light" : "dark"));
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header (same on every page; only aria-current changes) ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="index.html" aria-label="Home">AD</a>
+
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>Home</a></li>
+          <li><a href="about.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>About</a></li>
+          <li><a href="projects.html" aria-current="page">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></svg>Projects</a></li>
+          <li><a href="resume.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>Resume</a></li>
+        </ul>
+
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-header container">
+      <span class="eyebrow">Selected work</span>
+      <h1>3D models I've <span class="accent">designed and built.</span></h1>
+      <p>Each project has a video walkthrough of the model, followed by what it is and how I designed it.</p>
+    </section>
+
+    <!--
+      ===== HOW TO ADD A VIDEO OR PROJECT =====
+      - Put the YouTube link in data-youtube="..." (a full link or just the video ID).
+        A "Watch on YouTube" button is added automatically.
+        Leave it empty ("") to show a "Video coming soon" box.
+      - To add a new project, copy one whole <article class="card project-card"> ... </article>
+        block, paste it inside <div class="projects-grid">, and change the text.
+    -->
+    <section class="container">
+      <div class="projects-grid">
+
+        <article class="card project-card reveal">
+          <div class="video" data-youtube="" data-title="4-Cylinder Engine Model"></div>
+          <div class="project-body">
+            <span class="eyebrow">Engine assembly</span>
+            <h2>4-Cylinder Engine Model</h2>
+            <p>A complete 4-cylinder engine assembly modeled in CAD. I applied GD&amp;T tolerances and mechanical joint constraints to validate kinematic motion and component fit across the crankshaft, pistons, and valvetrain.</p>
+            <ul class="chips"><li>Full Assembly</li><li>GD&amp;T</li><li>Joint Constraints</li><li>Kinematics</li></ul>
+          </div>
+        </article>
+
+        <article class="card project-card reveal">
+          <div class="video" data-youtube="" data-title="Articulated Robotic Arm"></div>
+          <div class="project-body">
+            <span class="eyebrow">Robotics</span>
+            <h2>Articulated Robotic Arm</h2>
+            <p>A multi-axis articulating robotic arm with a rotating base, servo-actuated joints, and a parallel-linkage gripper. Weight-reduction cutouts help optimize range of motion, motor torque, and gripping stability.</p>
+            <ul class="chips"><li>Multi-Axis</li><li>Servo Joints</li><li>Parallel Linkage</li><li>Weight Reduction</li></ul>
+          </div>
+        </article>
+
+        <article class="card project-card reveal">
+          <div class="video" data-youtube="" data-title="Mechanical Claw"></div>
+          <div class="project-body">
+            <span class="eyebrow">Mechanism design</span>
+            <h2>Mechanical Claw</h2>
+            <p>An articulating mechanical claw designed, modeled, and assembled in CAD. I evaluated multi-bar linkage kinematics, joint friction, and lever ratios to maximize grip force, keep the jaws synchronized, and resist fatigue under repeated loading.</p>
+            <ul class="chips"><li>Multi-Bar Linkage</li><li>Lever Ratios</li><li>Fatigue Resistance</li></ul>
+          </div>
+        </article>
+
+        <article class="card project-card reveal">
+          <div class="video" data-youtube="" data-title="Toggle Clamp Latch"></div>
+          <div class="project-body">
+            <span class="eyebrow">Tooling &amp; fixtures</span>
+            <h2>Toggle Clamp Latch</h2>
+            <p>A heavy-duty toggle clamp latch using an over-center four-bar linkage. I optimized pivot placement and toggle angle for high mechanical advantage, rigid retention, and fail-safe locking under vibration and dynamic loads.</p>
+            <ul class="chips"><li>Four-Bar Linkage</li><li>Over-Center Lock</li><li>Mechanical Advantage</li></ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span data-year>2026</span> Atty Duron</span>
+      <span>Created by <a href="https://8bit-barahona.vercel.app" target="_blank" rel="noopener">Hector Barahona</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
