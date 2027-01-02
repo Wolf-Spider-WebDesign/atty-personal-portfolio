@@ -455,53 +455,78 @@ main { flex: 1; }
 .timeline h3 { font-size: 1.1rem; margin: 0.2rem 0 0.3rem; }
 .timeline p { color: var(--muted); margin: 0; font-size: 0.97rem; }
 
+
 /* ---------- Projects ---------- */
+
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
   gap: 2rem;
+  padding-bottom: 1rem;
 }
-.project-card { overflow: hidden; display: flex; flex-direction: column; }
-.project-card:hover { transform: translateY(-4px); box-shadow: 0 0 45px -16px var(--glow), var(--shadow); }
+
+.project-card {
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: 0 0 45px -16px var(--glow), var(--shadow);
+}
+
+/* Video containers */
 
 .video {
   position: relative;
+  width: 100%;
   aspect-ratio: 16 / 9;
+  overflow: hidden;
+  flex-shrink: 0;
   background: var(--bg-2);
   border-bottom: 1px solid var(--border);
 }
-.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
-.video-play {
+.video iframe {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* LinkedIn video embeds: original 504 x 399 proportions */
+
+.video.linkedin-video {
+  aspect-ratio: 504 / 399;
+  height: auto;
+  background: #fff;
+}
+
+.video.linkedin-video iframe {
   position: absolute;
   inset: 0;
   width: 100%;
-  padding: 0;
+  height: 100%;
   border: 0;
-  cursor: pointer;
-  background: #000;
+  background: #fff;
 }
-.video-play img { width: 100%; height: 100%; object-fit: cover; opacity: 0.85; transition: opacity 0.25s ease, transform 0.4s ease; }
-.video-play:hover img { opacity: 1; transform: scale(1.03); }
-.video-play .play-icon {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 72px;
-  height: 72px;
-  transform: translate(-50%, -50%);
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: rgba(47, 111, 236, 0.92);
-  color: #fff;
-  box-shadow: 0 0 0 8px rgba(47, 111, 236, 0.25);
-  transition: transform 0.25s ease;
-}
-.video-play:hover .play-icon { transform: translate(-50%, -50%) scale(1.08); }
-.video-play .play-icon svg { width: 30px; height: 30px; margin-left: 4px; }
 
-/* Shown when a project has no YouTube video yet */
+/* Video placeholder */
+
 .video-placeholder {
   position: absolute;
   inset: 0;
@@ -517,52 +542,123 @@ main { flex: 1; }
     linear-gradient(90deg, var(--grid-major) 1px, transparent 1px) 0 0 / 24px 24px,
     var(--bg-2);
 }
-.video-placeholder svg { width: 54px; height: 54px; color: var(--accent); }
 
-.project-body { padding: 1.8rem; display: flex; flex-direction: column; gap: 0.9rem; flex: 1; }
-.project-body .eyebrow { margin: 0; }
-.project-body h2 { font-size: 1.45rem; margin: 0; }
-.project-body p { color: var(--muted); margin: 0; }
-.project-body .btn-row { margin-top: auto; padding-top: 0.4rem; }
+.video-placeholder svg {
+  width: 54px;
+  height: 54px;
+  color: var(--accent);
+}
+
+/* Project information */
+
+.project-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  gap: 1rem;
+  padding: 1.8rem;
+}
+
+.project-body .eyebrow {
+  margin: 0;
+}
+
+.project-body h2 {
+  font-size: 1.45rem;
+  margin: 0;
+}
+
+.project-body p {
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.7;
+}
+
+.project-body .chips {
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.project-body .btn-row {
+  margin-top: 0.5rem;
+}
+
+/* Responsive project layout */
+
+@media (max-width: 960px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    max-width: 680px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .projects-grid {
+    gap: 1.5rem;
+  }
+
+  .project-body {
+    padding: 1.4rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .project-body {
+    padding: 1.2rem;
+  }
+
+  .project-body h2 {
+    font-size: 1.3rem;
+  }
+}
+
+
 
 /* ---------- Resume ---------- */
+
 .resume-frame {
-  padding: clamp(1rem, 3vw, 2.2rem);
+  position: relative;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #fff;
+
+  /* Standard portrait PDF proportions */
+  aspect-ratio: 8.5 / 11;
+
+  /* Prevent an excessively large viewer on wide screens */
+  max-width: 100%;
+  margin-inline: auto;
+
   box-shadow: 0 0 60px -22px var(--glow), var(--shadow);
 }
-.resume-sheet {
-  background: var(--sheet-bg);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: clamp(1.5rem, 5vw, 3.5rem);
-}
-.resume-head { text-align: center; border-bottom: 2px solid var(--accent); padding-bottom: 1.4rem; margin-bottom: 1.8rem; }
-.resume-head h2 { font-size: 2.2rem; margin-bottom: 0.2rem; }
-.resume-head .role { color: var(--accent); font-weight: 600; margin-bottom: 0.6rem; }
-.resume-contact { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.2rem; color: var(--muted); font-size: 0.93rem; }
 
-.resume-section { margin-bottom: 2rem; }
-.resume-section:last-child { margin-bottom: 0; }
-.resume-section > h3 {
-  font-size: 0.85rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--accent);
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 0.4rem;
-  margin-bottom: 1rem;
+.resume-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #fff;
 }
-.resume-item { margin-bottom: 1.3rem; }
-.resume-item:last-child { margin-bottom: 0; }
-.resume-item-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.2rem 1rem; }
-.resume-item-head h4 { margin: 0; font-size: 1.05rem; }
-.resume-item-head .when { font-family: "JetBrains Mono", monospace; font-size: 0.82rem; color: var(--muted); }
-.resume-item .sub { font-style: italic; color: var(--muted); margin: 0.1rem 0 0.4rem; font-size: 0.95rem; }
-.resume-item ul { margin: 0.3rem 0 0; padding-left: 1.2rem; color: var(--muted); font-size: 0.96rem; }
-.resume-item li { margin-bottom: 0.25rem; }
-.resume-skills { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1.2rem; font-size: 0.96rem; }
-.resume-skills dt { font-weight: 700; }
-.resume-skills dd { margin: 0; color: var(--muted); }
+
+/* ---------- Responsive Resume ---------- */
+
+@media (max-width: 760px) {
+  .resume-frame {
+    border-radius: 8px;
+    aspect-ratio: 8.5 / 11;
+  }
+}
+
+@media (max-width: 480px) {
+  .resume-frame {
+    border-radius: 6px;
+  }
+}
 
 /* ---------- Footer ---------- */
 .site-footer {
@@ -592,7 +688,6 @@ main { flex: 1; }
   .hero-visual { max-width: 420px; margin-inline: auto; width: 100%; }
   .about-grid .hero-visual { position: relative; top: 0; }
   .focus-grid { grid-template-columns: 1fr; }
-  .projects-grid { grid-template-columns: 1fr; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .connect { flex-direction: column; text-align: center; }
 }
